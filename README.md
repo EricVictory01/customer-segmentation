@@ -2,7 +2,7 @@
 
 An unsupervised machine learning project that groups customers into segments based on age, marital status, education, work experience, family size and spending score.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** (https://customer-segmentation-brpz3aiwyjun3hejaoyvzi.streamlit.app/)
 
 ## The problem
 Businesses can't treat every customer the same. This project finds natural groups in customer data so marketing, pricing and products can be targeted at each group.
